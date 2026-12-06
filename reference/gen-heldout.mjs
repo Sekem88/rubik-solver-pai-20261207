@@ -4,8 +4,8 @@
 import { createHash } from 'node:crypto';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { streamFor } from '/home/hatch/workspace/makefun/rubiks-cube-solver-01-run-20261129-kit-l92/rubiks-cube-solver-01-run-20261129-kit/program/generator/rng.ts';
-const { generate } = await import('/home/hatch/workspace/makefun/rubiks-cube-solver-01-run-20261129-kit-l92/rubiks-cube-solver-01-run-20261129-kit/program/generator/subject/generate.mjs');
+import { streamFor } from '../kit/program/generator/rng.ts';
+const { generate } = await import('../kit/program/generator/subject/generate.mjs');
 const [label, outDir] = process.argv.slice(2);
 const seed = createHash('sha256').update(label).digest('hex');
 const keys = [];
